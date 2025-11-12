@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Вітаємо!";
+}
+
+<h2>Вітаємо, @ViewBag.User!</h2>
+<p>Ви успішно увійшли в систему.</p>
+
+<form asp-action="Logout" method="post">
+    <button type="submit">Вийти</button>
+</form>
